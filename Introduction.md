@@ -5,7 +5,7 @@ Licensed under GPLv3 (and will continue to be), hence using it as a template or 
 All libraries utilized in this project must be royalty free.
  
 
-## <a name="currentState">Current state</a>
+### <a name="currentState">Current state</a>
 ![image](https://github.com/DMitev11/Try2Engine/assets/53034548/b9bd5f8b-231e-494c-90de-1e7157e93b12)
 
 Create a window, create a renderer, load an image and display it. For now the project demonstrates that it can be used as a skeleton for an expanding project, and provides necessary tools to add game-related modules/logic and build a game on top of it. This project has an out-of-the-box logger ([adapter of 'spdlog', with provided singleton for ease of use](https://github.com/DMitev11/Try2Engine/blob/main/engine/logger/logger.h)), [GUI library](#externalDependencies) to create your own windows and widgets ([layers](https://github.com/DMitev11/Try2Engine/blob/main/engine/gui/core/gui_layer.h) and [event-driven layer stack](https://github.com/DMitev11/Try2Engine/blob/main/engine/utils/layer_stack.h)), input and more. </br>
