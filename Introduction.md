@@ -47,7 +47,7 @@ GUI | [ImGui](https://github.com/ocornut/imgui) | GUI for in-engine windows and 
 Tests | [gtest](https://github.com/google/googletest) | Testing of modules and logic
 Build Tool | [CMake](https://cmake.org/) | Building project on different platforms (tested on Linux Mint and Windows)
 
-**Disclaimer:** All libraries marked with '*' are currently under consideration and another library could be implemented for the same purpose, in the near future. Discarding the implementation of the marked libraries is hardly improbable, but not unprohibited
+**Disclaimer:** All libraries marked with '*' are currently under consideration and another library could be implemented for the same purpose, in the near future. Discarding the implementation of the marked libraries is improbable, but not unprohibited
 
 
 ### **Build and run**
