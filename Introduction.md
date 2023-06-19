@@ -1,14 +1,14 @@
 # Try2Engine: 2D/3D Game Engine!
 
-Cross-platform open-source 2D/3D game engine. </br>
-Licensed under GPLv3 (and will continue to be), hence using it as a template or basis for other projects is permitted. </br>
+Cross-platform open-source 2D/3D game engine. <br>
+Licensed under GPLv3 (and will continue to be), hence using it as a template or basis for other projects is permitted. <br>
 All libraries utilized in this project must be royalty free.
  
 
 ### <a name="currentState">Current state</a>
 ![image](https://github.com/DMitev11/Try2Engine/assets/53034548/b9bd5f8b-231e-494c-90de-1e7157e93b12)
 
-Create a window, create a renderer, load an image and display it. For now the project demonstrates that it can be used as a skeleton for an expanding project, and provides necessary tools to add game-related modules/logic and build a game on top of it. This project has an out-of-the-box logger ([adapter of 'spdlog', with provided singleton for ease of use](https://github.com/DMitev11/Try2Engine/blob/main/engine/logger/logger.h)), [GUI library](#externalDependencies) to create your own windows and widgets ([layers](https://github.com/DMitev11/Try2Engine/blob/main/engine/gui/core/gui_layer.h) and [event-driven layer stack](https://github.com/DMitev11/Try2Engine/blob/main/engine/utils/layer_stack.h)), input and more. </br>
+Create a window, create a renderer, load an image and display it. For now the project demonstrates that it can be used as a skeleton for an expanding project, and provides necessary tools to add game-related modules/logic and build a game on top of it. This project has an out-of-the-box logger ([adapter of 'spdlog', with provided singleton for ease of use](https://github.com/DMitev11/Try2Engine/blob/main/engine/logger/logger.h)), [GUI library](#externalDependencies) to create your own windows and widgets ([layers](https://github.com/DMitev11/Try2Engine/blob/main/engine/gui/core/gui_layer.h) and [event-driven layer stack](https://github.com/DMitev11/Try2Engine/blob/main/engine/utils/layer_stack.h)), input and more. <br>
 
 Write your own application, using 'engine' module as you base and create a 2D game, or follow the 2D renderer implementation to implement a wrapper, facade or an adapter of a 3D rendering library, such as DirectX, Vulkan, or OpenGL/WebGL, maybe implement a 3D physics system, such as BulletPhysics, PhysX etc., write game-related logic and you can have a game.
 
@@ -25,11 +25,11 @@ Loader | [Load images](https://github.com/DMitev11/Try2Engine/blob/main/engine/l
 
 CMake Flag| variations | description
 --------- | ---------- | -----------
-WITH_SDL  | TRUE/FALSE | Build SDL3 based implementations in the project. There are a lot of facade and adapter implementations in the different source modules currently, due to which the majority of the project would require this flag to be 'TRUE' to build and run. You could still build a separate executable with this set to 'FALSE', ex. using only the 'Logger'. </br> Recommended 'TRUE'
-WITH_IMGUI | TRUE/FALSE | Required to build the currently implemented GUI in the project. </br> Recommended 'TRUE'
-WITH_SDL_IMAGE | TRUE/FALSE | Build the project with image loading with [SDL_image](https://github.com/libsdl-org/SDL_image). Strictly related to SDL2/3, and hard to build and run under Linux. </br> Recommended 'FALSE'
-WITH_STB | TRUE/FALSE | Another image loading external library, currently implemented in the loader. Versatile, lighter and easier to build and run. </br> Recommended 'TRUE'
-WITH_BOX2D | TRUE/FALSE | Includes BOX2D build dependencies and includes. Used in 'Try1' for now, later to be abstracted in a 'game/physics' module. </br> Recommended 'TRUE'
+WITH_SDL  | TRUE/FALSE | Build SDL3 based implementations in the project. There are a lot of facade and adapter implementations in the different source modules currently, due to which the majority of the project would require this flag to be 'TRUE' to build and run. You could still build a separate executable with this set to 'FALSE', ex. using only the 'Logger'. <br> Recommended 'TRUE'
+WITH_IMGUI | TRUE/FALSE | Required to build the currently implemented GUI in the project. <br> Recommended 'TRUE'
+WITH_SDL_IMAGE | TRUE/FALSE | Build the project with image loading with [SDL_image](https://github.com/libsdl-org/SDL_image). Strictly related to SDL2/3, and hard to build and run under Linux. <br> Recommended 'FALSE'
+WITH_STB | TRUE/FALSE | Another image loading external library, currently implemented in the loader. Versatile, lighter and easier to build and run. <br> Recommended 'TRUE'
+WITH_BOX2D | TRUE/FALSE | Includes BOX2D build dependencies and includes. Used in 'Try1' for now, later to be abstracted in a 'game/physics' module. <br> Recommended 'TRUE'
 
 
 ### <a name="externalDependencies"></a> External dependencies
@@ -51,14 +51,14 @@ Build Tool | [CMake](https://cmake.org/) | Building project on different platfor
 
 
 ### **Build and run**
-- `Windows (tested on Windows 11):` </br>
-    Requires a pre-installed CMake(3.15 and above) and a C++ compiler (ex. MSVC, GCC) with C++17 support. </br>
+- `Windows (tested on Windows 11):` <br>
+    Requires a pre-installed CMake(3.15 and above) and a C++ compiler (ex. MSVC, GCC) with C++17 support. <br>
     1. Choose a configuration - *Debug* or *Release*
     2. Run its corresponding batch file - **GenerateAndBuild<Debug/Release>X64.bat** , located in the root folder of the project
-    3. a: Execute **Run.bat** </br>
+    3. a: Execute **Run.bat** <br>
        b: Navigate to <u>./build/<Debug/Release></u>, and run **try1.exe**
 
-- `Linux (tested on Linux Mint):` </br>
+- `Linux (tested on Linux Mint):` <br>
     Requires a pre-installed CMake, C++ compiler (ex. GCC), X11 (for SDL) and GLFW (for Box2D) toolkit. For ease of use, these are the commands used to retrieve those kits during the development of the project:
     - ``` sudo apt-get install cmake ```
     - ``` sudo apt-get install build-essential ```
@@ -66,13 +66,13 @@ Build Tool | [CMake](https://cmake.org/) | Building project on different platfor
     - ``` sudo apt-get install xorg-dev libglul-mesa-dev ``` 
     1. Choose a configuration - *Debug* or *Release*
     2. Run its corresponding shell script - **GenerateAndBuild<Debug/Release>X64.sh**, located in the root folder of the project
-    3. a: Execute **Run.sh** </br>
+    3. a: Execute **Run.sh** <br>
        b: Navigate to <u>./build/tr1</u>, and run **try1**
 
 ### **Philosophy and how to contribute?**
-Project with modular architecture. </br>
-Every module in the project should be implemented with the intend that its libraries could change in the future. </br>
-This project adheres to the principle that every module should be initially implemented as an **adapter**, **facade**, **template** or a similar structural and creational patterns. This approach enables the internals of each module to evolve independently, while the code that utilizes each module remains unchanged. </br>
-_*Creational*_ patterns are up to personal preference. </br>
+Project with modular architecture. <br>
+Every module in the project should be implemented with the intend that its libraries could change in the future. <br>
+This project adheres to the principle that every module should be initially implemented as an **adapter**, **facade**, **template** or a similar structural and creational patterns. This approach enables the internals of each module to evolve independently, while the code that utilizes each module remains unchanged. <br>
+_*Creational*_ patterns are up to personal preference. <br>
 All libraries should be either **vendored** (and added as submodules) or fetched in a `CMake` configuration file
  
