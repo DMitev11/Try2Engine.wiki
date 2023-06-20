@@ -56,6 +56,11 @@ Preferred 'PascalCase' <br>
 * Stick to a single word 
 * If a nested namespace only implements functionality of its parent namespace, based on a library - name the namespace as the library. ex. ```namespace loader``` in which another namespace implements its functionality based on a library "libraryX" => ```namespace libraryX``` => valid: loader::libraryX...
 
+### <a name="fileNaming"> File names: </a>
+* Engine related files should be named in lower case, snake case (Not Enforced)
+* Application related files should be named in PascalCase (Not Enforced)
+* A file, declaring or defining a derived class or a nested namespace, implementing via a specific external library - use that library in the name. ex. window => sdl_window
+
 ### <a name="commitMessages"> Commit messages: </a>
 Simple, clear and easy to use convention - [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/):
 * Everything that is new - feat: <msg>
@@ -64,3 +69,5 @@ Simple, clear and easy to use convention - [conventional commits](https://www.co
 * Everything that is fix related - fix: <msg>
 * Everything fix related and urgent - fix!: <msg>
 * Everything fix related, specific only to a certain module - fix(<moduleName>): <msg>
+
+
