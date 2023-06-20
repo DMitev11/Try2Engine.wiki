@@ -8,7 +8,7 @@ Follows a mixture of [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuide
 
 ### <a name="enumerators"> Enumerators: </a>
 * PascalCase, member constants with prefix “k”. <br>
-  Ex. “Colors { kBlue = #0000FF, kGreen  = #008000}”, “Places { one, two }” <br>
+  Ex. “Colors { kBlue = #0000FF, kGreen  = #008000}”, “Places { kOne, kTwo }” <br>
 * Use enumerators to group related named constants [link](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#enum2-use-enumerations-to-represent-sets-of-related-named-constants)
 * Class enumerators are preferred [link](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#enum3-prefer-class-enums-over-plain-enums), but not enforced
 * Enumerators should be scoped in a class or a namespace
