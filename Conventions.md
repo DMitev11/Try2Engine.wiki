@@ -69,5 +69,6 @@ Simple, clear and easy to use convention - [conventional commits](https://www.co
 * Everything that is fix related - fix: <msg>
 * Everything fix related and urgent - fix!: <msg>
 * Everything fix related, specific only to a certain module - fix(<moduleName>): <msg>
+You can find further information [here](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13)
 
 
